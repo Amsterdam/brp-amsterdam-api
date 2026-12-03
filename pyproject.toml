@@ -44,7 +44,7 @@ dev = [
     "ruff==0.17.6",
 
     # Testing
-    "pytest-sugar==1.1.1",
+    # "pytest-sugar==1.1.1",  # Disabled, see (https://github.com/Teemu/pytest-sugar/issues/312)
     "termcolor==3.3.0",
 
     # Debugging
