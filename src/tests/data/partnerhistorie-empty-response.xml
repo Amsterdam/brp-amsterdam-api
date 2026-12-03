@@ -1,0 +1,19 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <vraagResponse xmlns="http://www.bprbzk.nl/GBA/LRDPlus/version1.1" xmlns:ns2="http://www.bprbzk.nl/GBA/LO3/version1.1">
+      <vraagReturn>
+        <persoonslijsten>
+          <ns2:item>
+            <ns2:categoriestapels/>
+          </ns2:item>
+        </persoonslijsten>
+        <resultaat>
+          <code>0</code>
+          <letter>A</letter>
+          <omschrijving>Aantal: 1.</omschrijving>
+          <referentie>337646b1-56f0-4b0c-9586-65391d68e861</referentie>
+        </resultaat>
+      </vraagReturn>
+    </vraagResponse>
+  </soap:Body>
+</soap:Envelope>
