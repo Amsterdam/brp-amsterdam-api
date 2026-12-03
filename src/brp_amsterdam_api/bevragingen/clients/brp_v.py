@@ -275,6 +275,8 @@ class BrpVAdhocServiceClient(BaseBrpClient):
         """
         partner_history = []
         for persoonslijst in response.persoonslijsten.item:
+            if not hasattr(persoonslijst.categoriestapels, "item"):
+                continue
             for categoriestapel in persoonslijst.categoriestapels.item:
                 partner = {}
                 for categorievoorkomen in categoriestapel.categorievoorkomens.item:
