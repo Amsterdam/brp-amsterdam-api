@@ -43,7 +43,7 @@ set to the URL of the BRP Amsterdam API. You can use uv to start the services:
 
 ```shell
 docker compose up -d -f ../docker-compose.yml
-export BRP_AMSTERDAM_URL=http://localhost:8095
+export BRP_AMSTERDAM_URL=http://localhost:8025
 ```
 
 ```shell
