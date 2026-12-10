@@ -10,7 +10,7 @@ services:
       - ASPNETCORE_ENVIRONMENT=Release
       - ASPNETCORE_URLS=http://+:5010
     ports:
-      - "5010:5010"
+      - "8026:5010"
     # volumes:
     #   - ./src/config/BrpService:/app/Data
 
@@ -18,7 +18,7 @@ services:
     build:
       context: .
     ports:
-      - "8095:8000"
+      - "8025:8000"
     links:
       - personen-mock
     depends_on:
