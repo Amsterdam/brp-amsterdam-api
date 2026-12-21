@@ -18,8 +18,7 @@ class TestBrpAdreshistorieView:
             url = reverse("brp-adreshistorie")
             token = build_jwt_token(
                 [
-                    "benk-brp-personen-api",
-                    "benk-brp-adreshistorie-api",
+                    "benk-brp-raadpleegscherm",
                     "benk-brp-gegevensset-20",
                 ]
             )
@@ -73,8 +72,7 @@ class TestBrpAdreshistorieView:
             url = reverse("brp-adreshistorie")
             token = build_jwt_token(
                 [
-                    "benk-brp-personen-api",
-                    "benk-brp-adreshistorie-api",
+                    "benk-brp-raadpleegscherm",
                     "benk-brp-gegevensset-20",
                 ]
             )
