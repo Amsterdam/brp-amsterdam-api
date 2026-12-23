@@ -14,7 +14,7 @@ COPY pyproject.toml uv.lock ./
 ENV CC=/usr/bin/gcc \
     UV_PROJECT_ENVIRONMENT=/app/.venv
 
-RUN uv sync --frozen --no-install-project --all-groups
+RUN uv sync --frozen --no-install-project --all-groups --no-group orjson
 
 # Start runtime image,
 FROM python:3.14-slim-trixie
@@ -48,7 +48,7 @@ ENV VIRTUAL_ENV=/app/.venv \
     REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
 
 RUN /app/.venv/bin/python src/manage.py collectstatic --noinput \
- && update-ca-certificates --verbose
+    && update-ca-certificates --verbose
 
 EXPOSE 8000
 USER brpamsterdamapi
